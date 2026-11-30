@@ -1,0 +1,23 @@
+{
+  "name": "growth-museum-intro",
+  "version": "1.0.0",
+  "private": false,
+  "description": "年轮 · 一个人的成长博物馆的纸艺介绍片，使用 Remotion 制作。",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MuseumIntro out/museum-intro.mp4",
+    "still": "remotion still src/index.ts MuseumIntro out/preview.png --frame=720"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "@remotion/cli": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "typescript": "^5.7.3"
+  }
+}
